@@ -1,0 +1,20 @@
+[package]
+name = "purevox"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "purevox"
+path = "src/lib.rs"
+
+[[bin]]
+name = "purevox"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+hound = "3"
+nnnoiseless = "0.5"
+
+[dev-dependencies]
